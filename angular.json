@@ -67,7 +67,14 @@
             },
             "ci": {
               "progress": false
+            },
+          "github-pages": {
+            "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_Farbwahl/",
+            "outputPath": {
+              "base": "docs",
+              "browser": ""
             }
+          }
           },
           "defaultConfiguration": "production"
         },
