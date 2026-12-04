@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { LowerUpperWerte } from '../LowerUpperWerte';
+import { LowerUpperWerte } from '../lower-upper-werte';
 
 
 /**
@@ -13,6 +13,8 @@ import { LowerUpperWerte } from '../LowerUpperWerte';
 })
 export class Seite3Page {
 
-  public zweiWerte: LowerUpperWerte = { lower: 10,
-                                        upper: 90 };
+  public zweiWerte: LowerUpperWerte = {
+                                        lower: 10,
+                                        upper: 90
+                                      };
 }
