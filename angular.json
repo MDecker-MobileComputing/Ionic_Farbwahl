@@ -73,7 +73,9 @@
             "outputPath": {
               "base": "docs",
               "browser": ""
-            }
+            },
+            "sourceMap": true,
+            "optimization": false            
           }
           },
           "defaultConfiguration": "production"
